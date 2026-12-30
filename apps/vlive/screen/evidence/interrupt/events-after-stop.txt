@@ -1,0 +1,19 @@
+00:00  listening with automatic interruption
+00:12  playback-started
+00:13  playback-ended
+00:14  playback-started
+00:15  playback-ended
+00:17  playback-started
+00:18  playback-ended
+00:35  playback-started
+00:36  playback-ended
+00:37  playback-started
+00:37  interrupted
+00:44  playback-started
+00:45  playback-ended
+00:45  playback-started
+00:46  playback-ended
+00:48  playback-started
+00:49  playback-ended
+01:05  screen sharing stopped
+01:05  call ended

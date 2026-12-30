@@ -1,0 +1,139 @@
+{
+  "checks": {
+    "single_media_socket": true,
+    "same_event_image_pcm": true,
+    "one_synthetic_display": true,
+    "preview_visible": true,
+    "pcm16_in": true,
+    "multi_frame_each_color": true,
+    "pcm16_out": true,
+    "caption_red": true,
+    "caption_blue": true,
+    "playback_seen": true,
+    "kept_uploading_while_playing": true,
+    "display_track_ended": true,
+    "quiet_after_end": true,
+    "websocket_closed": true,
+    "no_page_or_protocol_errors": true,
+    "barge_in": true,
+    "local_barge_stop": true,
+    "local_output_nonzero": true
+  },
+  "turns": [
+    {
+      "socket": 1,
+      "started": 14.422,
+      "words": "",
+      "transcript": "屏幕中间的方块是红色的。",
+      "peak": 13984,
+      "samples": 62400,
+      "rate": 24000,
+      "text": "屏幕中间的方块是红色的。",
+      "visible": true,
+      "file": "response-0.wav",
+      "sha256": "560fa9e9fa764ac51f1941ef06707553e884d6888b6845e92172894362b2b62d"
+    },
+    {
+      "socket": 1,
+      "started": 37.676,
+      "words": "",
+      "transcript": "蓝色。天空、大海、牛仔裤、",
+      "peak": 15740,
+      "samples": 72000,
+      "rate": 24000,
+      "text": "蓝色。天空、大海、牛仔裤、",
+      "visible": false,
+      "file": "response-1.wav",
+      "sha256": "a0fd1636e45a7485d2b401539b90e94c0133ff129c9581abd458adc067429bc7"
+    },
+    {
+      "socket": 1,
+      "started": 46.307,
+      "words": "",
+      "transcript": "这个方块是蓝色的。",
+      "peak": 17014,
+      "samples": 49920,
+      "rate": 24000,
+      "text": "这个方块是蓝色的。",
+      "visible": true,
+      "file": "response-2.wav",
+      "sha256": "29ba65c72d1587b26dadfbfd8d8e265c21e0c24488d3ae2a8a355951d5ce19c8"
+    }
+  ],
+  "frames": {
+    "blue": 43,
+    "red": 23
+  },
+  "input_packets": 327,
+  "overlap_packets": 27,
+  "playback_acks": 9,
+  "pcm_in_seconds": 65.4,
+  "timing": [
+    {
+      "phase": "red",
+      "speech_start": 7231,
+      "speech_end": 11040,
+      "server_speech_start": 8614,
+      "server_speech_end": 12941,
+      "first_ws_packet": 14425,
+      "first_playback_activation": 14420,
+      "end_to_first_ws_packet": 3385,
+      "end_to_playback_activation": 3380,
+      "first_ws_audio": 16695,
+      "first_local_audio": 16711,
+      "end_to_first_ws_audio": 5655,
+      "end_to_first_local_audio": 5671,
+      "overlap": false
+    },
+    {
+      "phase": "blue",
+      "speech_start": 27250,
+      "speech_end": 35041,
+      "server_speech_start": 27712,
+      "server_speech_end": 36125,
+      "first_ws_packet": 37678,
+      "first_playback_activation": 37661,
+      "end_to_first_ws_packet": 2637,
+      "end_to_playback_activation": 2620,
+      "first_ws_audio": 37678,
+      "first_local_audio": 38181,
+      "end_to_first_ws_audio": 2637,
+      "end_to_first_local_audio": 3140,
+      "overlap": false
+    },
+    {
+      "phase": "barge",
+      "speech_start": 38892,
+      "speech_end": 43542,
+      "server_speech_start": 41283,
+      "server_speech_end": 44723,
+      "first_ws_packet": 46309,
+      "first_playback_activation": 46304,
+      "end_to_first_ws_packet": 2767,
+      "end_to_playback_activation": 2762,
+      "first_ws_audio": 47608,
+      "first_local_audio": 47622,
+      "end_to_first_ws_audio": 4066,
+      "end_to_first_local_audio": 4080,
+      "overlap": true,
+      "local_interrupt": 38964,
+      "last_audible_sample": 38981,
+      "onset_to_interrupt": 72,
+      "onset_to_quiet": 89
+    }
+  ],
+  "input": [
+    {
+      "text": "请告诉我，屏幕中间的方块是什么颜色？",
+      "phase": "red"
+    },
+    {
+      "text": "现在屏幕中间的方块变成什么颜色了？请先说出颜色，再举五个这种颜色的东西。",
+      "phase": "blue"
+    },
+    {
+      "text": "等一下，先停一下。请只回答现在方块的颜色。",
+      "phase": "barge"
+    }
+  ]
+}

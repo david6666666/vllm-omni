@@ -1,0 +1,100 @@
+{
+  "checks": {
+    "single_media_socket": true,
+    "same_event_image_pcm": true,
+    "one_synthetic_display": true,
+    "preview_visible": true,
+    "pcm16_in": true,
+    "multi_frame_each_color": true,
+    "pcm16_out": true,
+    "caption_red": true,
+    "caption_blue": true,
+    "playback_seen": true,
+    "kept_uploading_while_playing": true,
+    "display_track_ended": true,
+    "quiet_after_end": true,
+    "websocket_closed": true,
+    "no_page_or_protocol_errors": true,
+    "local_output_nonzero": true
+  },
+  "turns": [
+    {
+      "socket": 1,
+      "started": 13.836,
+      "words": "",
+      "transcript": "屏幕中间的方块是红色的。",
+      "peak": 13082,
+      "samples": 65280,
+      "rate": 24000,
+      "text": "屏幕中间的方块是红色的。",
+      "visible": true,
+      "file": "response-0.wav",
+      "sha256": "e89c1438ceb209e049d03a77bc888721852c891e44b45923b7a5017e75371803"
+    },
+    {
+      "socket": 1,
+      "started": 32.342,
+      "words": "",
+      "transcript": "现在屏幕中间的方块变成蓝色了。",
+      "peak": 14249,
+      "samples": 93120,
+      "rate": 24000,
+      "text": "现在屏幕中间的方块变成蓝色了。",
+      "visible": true,
+      "file": "response-1.wav",
+      "sha256": "8735ef7a794976d7891bed3c135904ceef75a48efebc2dad4e2a1a0c607785d8"
+    }
+  ],
+  "frames": {
+    "red": 22,
+    "blue": 24
+  },
+  "input_packets": 228,
+  "overlap_packets": 32,
+  "playback_acks": 8,
+  "pcm_in_seconds": 45.6,
+  "timing": [
+    {
+      "phase": "red",
+      "speech_start": 7272,
+      "speech_end": 11082,
+      "server_speech_start": 8018,
+      "server_speech_end": null,
+      "first_ws_packet": 13838,
+      "first_playback_activation": 13834,
+      "end_to_first_ws_packet": 2756,
+      "end_to_playback_activation": 2752,
+      "first_ws_audio": 18908,
+      "first_local_audio": 18903,
+      "end_to_first_ws_audio": 7826,
+      "end_to_first_local_audio": 7821,
+      "overlap": false
+    },
+    {
+      "phase": "blue",
+      "speech_start": 26292,
+      "speech_end": 29761,
+      "server_speech_start": null,
+      "server_speech_end": null,
+      "first_ws_packet": 32344,
+      "first_playback_activation": 32340,
+      "end_to_first_ws_packet": 2583,
+      "end_to_playback_activation": 2579,
+      "first_ws_audio": 36610,
+      "first_local_audio": 36811,
+      "end_to_first_ws_audio": 6849,
+      "end_to_first_local_audio": 7050,
+      "overlap": false
+    }
+  ],
+  "input": [
+    {
+      "text": "请告诉我，屏幕中间的方块是什么颜色？",
+      "phase": "red"
+    },
+    {
+      "text": "现在屏幕中间的方块变成什么颜色了？",
+      "phase": "blue"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+00:00  listening with native turn detection
+00:12  playback-started
+00:12  playback-ended
+00:17  playback-started
+00:17  playback-ended
+00:21  playback-started
+00:23  playback-ended
+00:30  playback-started
+00:31  playback-ended
+00:35  playback-started
+00:36  playback-ended
+00:39  playback-started
+00:40  playback-ended
+00:41  playback-started
+00:42  playback-ended
+00:45  screen sharing stopped
+00:45  call ended

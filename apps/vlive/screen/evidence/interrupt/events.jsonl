@@ -1,0 +1,752 @@
+{"t": 0.597, "type": "playing", "playing": false, "active": false}
+{"t": 0.178, "type": "socket", "playing": false, "socket": 1, "host": "127.0.0.1", "port": 8091, "path": "/v1/realtime"}
+{"t": 1.148, "type": "session.update", "playing": false, "socket": 1, "direction": "send", "model": "minicpmo-5.5", "modalities": ["audio", "text"], "voice": null, "input_audio_format": "pcm16"}
+{"t": 1.739, "type": "session.created", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 1.741, "type": "session.updated", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 1.785, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 1.96, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 2.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 2.328, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 2.328, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 2.359, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 2.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 2.62, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 2.762, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 2.916, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 2.916, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 2.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 3.159, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 3.21, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 3.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 3.504, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 3.504, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 3.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 3.761, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 3.798, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 3.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 4.086, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 4.086, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 4.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 4.355, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 4.377, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 4.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 4.674, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 4.674, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 4.76, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 4.955, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 4.968, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 5.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 5.261, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 5.261, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 5.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 5.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 5.763, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 5.96, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 6.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 6.35, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 6.351, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 6.351, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 6.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 6.555, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 6.643, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 6.644, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 6.644, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 6.761, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 6.939, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 6.94, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 6.959, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 7.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 7.233, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 7.359, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 8412.9, "rate": 16000}
+{"t": 7.528, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 7.528, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 7.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 14001.5, "rate": 16000}
+{"t": 7.767, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 10515.7, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 7.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 12136.3, "rate": 16000}
+{"t": 8.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 10234.6, "rate": 16000}
+{"t": 8.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 323.3, "rate": 16000}
+{"t": 8.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 1634.3, "rate": 16000}
+{"t": 8.614, "type": "input_audio_buffer.speech_started", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 8.614, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 8.615, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 8.615, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 8.761, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 11352.3, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 8.908, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 8.909, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 8.909, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 8.909, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 8.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 7936.3, "rate": 16000}
+{"t": 9.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 8608.7, "rate": 16000}
+{"t": 9.204, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 9.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 7030.3, "rate": 16000}
+{"t": 9.497, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 9.497, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 9.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4943.1, "rate": 16000}
+{"t": 9.767, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4693.6, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 9.792, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 9.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4667.2, "rate": 16000}
+{"t": 10.086, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 10.086, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 10.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3539.8, "rate": 16000}
+{"t": 10.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3480.2, "rate": 16000}
+{"t": 10.38, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 10.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4702.9, "rate": 16000}
+{"t": 10.675, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 10.676, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 10.766, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4116.9, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 10.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3769.0, "rate": 16000}
+{"t": 10.97, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 11.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 1838.5, "rate": 16000}
+{"t": 11.263, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 11.263, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 11.355, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 11.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 11.557, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 11.766, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 11.854, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 11.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 12.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 12.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 12.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 12.767, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 12.941, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 12.941, "type": "input_audio_buffer.speech_stopped", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 12.941, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 12.941, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 12.941, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 12.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 13.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 13.238, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 13.239, "type": "response.created", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 13.239, "type": "response.speak", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 13.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 13.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 13.764, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 13.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 14.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 14.361, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 14.425, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 12480, "rms": 14.4, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 14.425, "type": "playing", "playing": true, "active": true}
+{"t": 14.45, "type": "log:playback-started", "playing": true, "text": "00:12  playback-started"}
+{"t": 14.557, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 14.633, "type": "response.output_audio_transcript.delta", "playing": true, "socket": 1, "direction": "recv", "text": "屏幕中间的方块"}
+{"t": 14.764, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 14.941, "type": "playback.ack", "playing": true, "socket": 1, "direction": "send", "ms": 520, "truncate": false}
+{"t": 14.942, "type": "playing", "playing": false, "active": false}
+{"t": 14.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 15.0, "type": "log:playback-ended", "playing": false, "text": "00:13  playback-ended"}
+{"t": 15.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 15.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 15.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 15.761, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 15.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 16.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 16.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 16.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 16.695, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 11520, "rms": 2661.4, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 16.695, "type": "playing", "playing": true, "active": true}
+{"t": 16.696, "type": "response.output_audio_transcript.delta", "playing": true, "socket": 1, "direction": "recv", "text": ""}
+{"t": 16.696, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 16.696, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 16.696, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 16.697, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 16.697, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 16.76, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 16.84, "type": "log:playback-started", "playing": true, "text": "00:14  playback-started"}
+{"t": 16.958, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 17.156, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 17.165, "type": "playback.ack", "playing": true, "socket": 1, "direction": "send", "ms": 1000, "truncate": false}
+{"t": 17.165, "type": "playing", "playing": false, "active": false}
+{"t": 17.207, "type": "log:playback-ended", "playing": false, "text": "00:15  playback-ended"}
+{"t": 17.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 17.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 17.763, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 17.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 18.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 18.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 18.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 18.757, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 18.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 19.122, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 24000, "rms": 2336.8, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 19.122, "type": "playing", "playing": true, "active": true}
+{"t": 19.123, "type": "response.output_audio_transcript.delta", "playing": true, "socket": 1, "direction": "recv", "text": "是红色的。"}
+{"t": 19.123, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 19.123, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 19.123, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 19.123, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 19.124, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 19.157, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 19.231, "type": "log:playback-started", "playing": true, "text": "00:17  playback-started"}
+{"t": 19.357, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 19.558, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 19.765, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 19.957, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 20.079, "type": "response.output_audio.delta", "playing": true, "socket": 1, "direction": "recv", "samples": 14400, "rms": 1863.5, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 20.108, "type": "playback.ack", "playing": true, "socket": 1, "direction": "send", "ms": 2000, "truncate": false}
+{"t": 20.157, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 20.289, "type": "response.output_audio_transcript.delta", "playing": true, "socket": 1, "direction": "recv", "text": ""}
+{"t": 20.29, "type": "response.output_audio_transcript.done", "playing": true, "socket": 1, "direction": "recv", "text": "屏幕中间的方块是红色的。"}
+{"t": 20.291, "type": "response.done", "playing": true, "socket": 1, "direction": "recv", "status": "completed"}
+{"t": 20.292, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.32, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.32, "type": "playback.acknowledged", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.32, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.321, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.321, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.354, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.355, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.355, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.355, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.356, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.356, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.356, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.356, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.356, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.356, "type": "playback.acknowledged", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.356, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.357, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 20.364, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.364, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.364, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.365, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.365, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.558, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 20.584, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.584, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.584, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.585, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.585, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.616, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.616, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.616, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.616, "type": "playback.acknowledged", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.617, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 20.709, "type": "playback.ack", "playing": true, "socket": 1, "direction": "send", "ms": 2600, "truncate": false}
+{"t": 20.711, "type": "playing", "playing": false, "active": false}
+{"t": 20.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 20.884, "type": "log:playback-ended", "playing": false, "text": "00:18  playback-ended"}
+{"t": 20.909, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 20.909, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 20.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 21.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 21.203, "type": "playback.acknowledged", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 21.204, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 21.355, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 21.498, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 21.498, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 21.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 21.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 21.793, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 21.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 22.087, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 22.087, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 22.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 22.355, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 22.381, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 22.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 22.677, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 22.677, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 22.764, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 22.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 22.973, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 23.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 23.267, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 23.267, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 23.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 23.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 23.562, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 23.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "red", "width": 768, "height": 512, "rgb": [227, 21, 23], "size": 4478}}
+{"t": 23.857, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 23.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 24.152, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 24.152, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 24.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 24.184, "type": "switched_to_blue", "playing": false}
+{"t": 24.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 24.446, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 24.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 24.742, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 24.742, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 24.767, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 24.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 25.036, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 25.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 25.333, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 25.333, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 25.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 25.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 25.626, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 25.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 25.921, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 25.922, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 25.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 26.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 26.216, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 26.359, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 26.51, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 26.51, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 26.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 26.761, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 26.806, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 26.963, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 27.122, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 27.122, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 27.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 27.359, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 2013.3, "rate": 16000}
+{"t": 27.418, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 27.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4450.5, "rate": 16000}
+{"t": 27.712, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 27.712, "type": "input_audio_buffer.speech_started", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 27.712, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 27.758, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3904.9, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 27.959, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4399.5, "rate": 16000}
+{"t": 28.009, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 28.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4822.7, "rate": 16000}
+{"t": 28.303, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 28.303, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 28.359, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4965.9, "rate": 16000}
+{"t": 28.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4131.2, "rate": 16000}
+{"t": 28.601, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 28.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4052.4, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 28.895, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 28.895, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 28.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4702.6, "rate": 16000}
+{"t": 29.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3899.5, "rate": 16000}
+{"t": 29.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3914.8, "rate": 16000}
+{"t": 29.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3662.3, "rate": 16000}
+{"t": 29.764, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4626.1, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 29.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4187.2, "rate": 16000}
+{"t": 29.991, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 29.992, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 29.992, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 29.992, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 30.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4926.5, "rate": 16000}
+{"t": 30.287, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 30.287, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 30.287, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 30.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3207.9, "rate": 16000}
+{"t": 30.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4776.9, "rate": 16000}
+{"t": 30.582, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 30.764, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 2976.3, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 30.876, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 30.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 38.5, "rate": 16000}
+{"t": 31.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4300.6, "rate": 16000}
+{"t": 31.172, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 31.172, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 31.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4058.8, "rate": 16000}
+{"t": 31.467, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 31.467, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 31.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4212.2, "rate": 16000}
+{"t": 31.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4147.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 31.765, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 31.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4210.4, "rate": 16000}
+{"t": 32.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4405.5, "rate": 16000}
+{"t": 32.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3331.0, "rate": 16000}
+{"t": 32.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3504.9, "rate": 16000}
+{"t": 32.763, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 2.9, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 32.854, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 32.854, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 32.854, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 32.854, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 32.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4038.9, "rate": 16000}
+{"t": 33.148, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 33.148, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 33.148, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 33.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3122.5, "rate": 16000}
+{"t": 33.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4936.1, "rate": 16000}
+{"t": 33.443, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 33.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3639.9, "rate": 16000}
+{"t": 33.737, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 33.738, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 33.766, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4000.4, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 33.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4064.6, "rate": 16000}
+{"t": 34.032, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 34.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 5177.2, "rate": 16000}
+{"t": 34.326, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 34.326, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 34.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3582.2, "rate": 16000}
+{"t": 34.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3947.2, "rate": 16000}
+{"t": 34.622, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 34.767, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4636.3, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 34.917, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 34.917, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 34.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 2594.1, "rate": 16000}
+{"t": 35.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 1068.2, "rate": 16000}
+{"t": 35.211, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 35.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 35.505, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 35.506, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 35.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 35.768, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 35.8, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 35.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 36.125, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 36.125, "type": "input_audio_buffer.speech_stopped", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 36.125, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 36.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 36.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 36.419, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 36.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 36.713, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 36.713, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 36.761, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 36.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 36.992, "type": "response.created", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 37.009, "type": "response.speak", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 37.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 37.359, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 37.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 37.678, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 12480, "rms": 34.6, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 37.679, "type": "playing", "playing": true, "active": true}
+{"t": 37.679, "type": "response.output_audio_transcript.delta", "playing": true, "socket": 1, "direction": "recv", "text": "蓝色。"}
+{"t": 37.764, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 37.821, "type": "log:playback-started", "playing": true, "text": "00:35  playback-started"}
+{"t": 37.957, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 38.158, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 38.181, "type": "playback.ack", "playing": true, "socket": 1, "direction": "send", "ms": 520, "truncate": false}
+{"t": 38.182, "type": "playing", "playing": false, "active": false}
+{"t": 38.188, "type": "log:playback-ended", "playing": false, "text": "00:36  playback-ended"}
+{"t": 38.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 38.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 38.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 38.77, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 11520, "rms": 3068.2, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 38.771, "type": "playing", "playing": true, "active": true}
+{"t": 38.771, "type": "response.output_audio_transcript.delta", "playing": true, "socket": 1, "direction": "recv", "text": ""}
+{"t": 38.771, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 38.771, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 38.772, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 38.772, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 38.772, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 38.925, "type": "log:playback-started", "playing": true, "text": "00:37  playback-started"}
+{"t": 38.958, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 2784.5, "rate": 16000}
+{"t": 38.965, "type": "playback.ack", "playing": true, "socket": 1, "direction": "send", "ms": 720, "truncate": true}
+{"t": 38.966, "type": "playing", "playing": false, "active": false}
+{"t": 39.109, "type": "log:interrupted", "playing": false, "text": "00:37  interrupted"}
+{"t": 39.159, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 5345.8, "rate": 16000}
+{"t": 39.359, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3919.0, "rate": 16000}
+{"t": 39.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3395.7, "rate": 16000}
+{"t": 39.764, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3.7, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 39.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 2709.1, "rate": 16000}
+{"t": 40.031, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 24000, "rms": 1860.0, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 40.032, "type": "response.output_audio_transcript.delta", "playing": false, "socket": 1, "direction": "recv", "text": "天空、大海、"}
+{"t": 40.032, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 40.032, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 40.032, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 40.032, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 40.032, "type": "playback.acknowledged", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 40.033, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 40.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3847.8, "rate": 16000}
+{"t": 40.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 5155.9, "rate": 16000}
+{"t": 40.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4980.2, "rate": 16000}
+{"t": 40.759, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4193.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 40.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 1020.6, "rate": 16000}
+{"t": 41.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 1990.4, "rate": 16000}
+{"t": 41.282, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 24000, "rms": 2397.4, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 41.282, "type": "response.output_audio_transcript.delta", "playing": false, "socket": 1, "direction": "recv", "text": "牛仔裤、"}
+{"t": 41.282, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.282, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.283, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.283, "type": "playback.acknowledged", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.283, "type": "input_audio_buffer.speech_started", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.283, "type": "response.output_audio_transcript.done", "playing": false, "socket": 1, "direction": "recv", "text": "蓝色。天空、大海、牛仔裤、"}
+{"t": 41.283, "type": "response.done", "playing": false, "socket": 1, "direction": "recv", "status": "cancelled"}
+{"t": 41.283, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.283, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.284, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.284, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.284, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.284, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.284, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.284, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 5112.2, "rate": 16000}
+{"t": 41.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3752.4, "rate": 16000}
+{"t": 41.572, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.572, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.572, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.764, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4017.7, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 41.867, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 41.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4233.5, "rate": 16000}
+{"t": 42.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4391.6, "rate": 16000}
+{"t": 42.162, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 42.162, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 42.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4718.9, "rate": 16000}
+{"t": 42.457, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 42.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3892.8, "rate": 16000}
+{"t": 42.766, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3333.9, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 42.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4857.3, "rate": 16000}
+{"t": 43.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4406.8, "rate": 16000}
+{"t": 43.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3137.1, "rate": 16000}
+{"t": 43.551, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 43.551, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 43.551, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 43.551, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 43.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 3935.6, "rate": 16000}
+{"t": 43.766, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 4.7, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 43.842, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 43.842, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 43.842, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 43.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 44.134, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 44.135, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 44.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 44.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 44.428, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 44.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 44.723, "type": "input_audio_buffer.speech_stopped", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 44.723, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 44.723, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 44.764, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 44.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 45.017, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 45.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 45.312, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 45.313, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 45.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 45.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 45.607, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 45.764, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 45.904, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 45.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 46.001, "type": "response.created", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 46.004, "type": "response.speak", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 46.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 46.309, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 12480, "rms": 21.0, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 46.31, "type": "playing", "playing": true, "active": true}
+{"t": 46.312, "type": "response.output_audio_transcript.delta", "playing": true, "socket": 1, "direction": "recv", "text": "这个方块是蓝色"}
+{"t": 46.357, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 46.457, "type": "log:playback-started", "playing": true, "text": "00:44  playback-started"}
+{"t": 46.556, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 46.759, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 46.821, "type": "playback.ack", "playing": true, "socket": 1, "direction": "send", "ms": 520, "truncate": false}
+{"t": 46.822, "type": "playing", "playing": false, "active": false}
+{"t": 46.822, "type": "log:playback-ended", "playing": false, "text": "00:45  playback-ended"}
+{"t": 46.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 47.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 47.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 47.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 47.608, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 11520, "rms": 3056.8, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 47.608, "type": "playing", "playing": true, "active": true}
+{"t": 47.609, "type": "response.output_audio_transcript.delta", "playing": true, "socket": 1, "direction": "recv", "text": ""}
+{"t": 47.609, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 47.609, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 47.609, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 47.609, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 47.61, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 47.74, "type": "log:playback-started", "playing": true, "text": "00:45  playback-started"}
+{"t": 47.762, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 47.956, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 48.084, "type": "playback.ack", "playing": true, "socket": 1, "direction": "send", "ms": 1000, "truncate": false}
+{"t": 48.084, "type": "playing", "playing": false, "active": false}
+{"t": 48.106, "type": "log:playback-ended", "playing": false, "text": "00:46  playback-ended"}
+{"t": 48.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 48.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 48.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 48.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 48.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 49.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 49.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 49.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 49.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 49.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 50.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 50.271, "type": "response.output_audio.delta", "playing": false, "socket": 1, "direction": "recv", "samples": 25920, "rms": 2705.0, "rate": 24000, "format": "pcm16", "rate_on_wire": 24000}
+{"t": 50.271, "type": "playing", "playing": true, "active": true}
+{"t": 50.272, "type": "response.output_audio_transcript.delta", "playing": true, "socket": 1, "direction": "recv", "text": "的。"}
+{"t": 50.272, "type": "response.output_audio_transcript.done", "playing": true, "socket": 1, "direction": "recv", "text": "这个方块是蓝色的。"}
+{"t": 50.272, "type": "response.done", "playing": true, "socket": 1, "direction": "recv", "status": "completed"}
+{"t": 50.273, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.273, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.273, "type": "playback.acknowledged", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.273, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.273, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.273, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.308, "type": "log:playback-started", "playing": true, "text": "00:48  playback-started"}
+{"t": 50.358, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 50.404, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.404, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.404, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.405, "type": "playback.acknowledged", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.405, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.405, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.406, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.406, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.406, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.406, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.407, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.55, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.55, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.55, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.55, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.556, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 50.764, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 50.846, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 50.957, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 51.138, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 51.138, "type": "input_audio_buffer.processed", "playing": true, "socket": 1, "direction": "recv"}
+{"t": 51.156, "type": "input_audio_buffer.append", "playing": true, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 51.34, "type": "playback.ack", "playing": true, "socket": 1, "direction": "send", "ms": 2080, "truncate": false}
+{"t": 51.34, "type": "playing", "playing": false, "active": false}
+{"t": 51.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 51.411, "type": "log:playback-ended", "playing": false, "text": "00:49  playback-ended"}
+{"t": 51.433, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 51.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 51.729, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 51.729, "type": "playback.acknowledged", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 51.729, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 51.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 51.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 52.022, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 52.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 52.316, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 52.316, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 52.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 52.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 52.611, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 52.76, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 52.906, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 52.906, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 52.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 53.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 53.2, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 53.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 53.495, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 53.495, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 53.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 53.759, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 53.817, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 53.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 54.113, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 54.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 54.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 54.401, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 54.401, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 54.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 54.698, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 54.699, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 54.764, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 54.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 54.993, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 55.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 55.287, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 55.287, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 55.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 55.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 55.581, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 55.762, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 55.876, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 55.876, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 55.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 56.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 56.173, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 56.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 56.467, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 56.467, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 56.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 56.76, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 56.762, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 56.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 57.058, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 57.059, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 57.158, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 57.354, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 57.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 57.558, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 57.647, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 57.768, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 57.942, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 57.943, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 57.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 58.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 58.238, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 58.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 58.532, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 58.532, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 58.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 58.765, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 58.828, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 58.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 59.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 59.357, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 59.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 59.76, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 59.925, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 59.925, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 59.925, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 59.925, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 59.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 60.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 60.221, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 60.221, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 60.222, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 60.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 60.515, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 60.515, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 60.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 60.758, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 60.809, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 60.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 61.104, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 61.104, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 61.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 61.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 61.397, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 61.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 61.695, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 61.695, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 61.761, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 61.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 61.989, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 62.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 62.282, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 62.283, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 62.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 62.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 62.576, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 62.763, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 62.87, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 62.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 63.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 63.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 63.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 63.763, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 63.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 63.956, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 63.956, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 63.956, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 63.956, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 63.956, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 64.157, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 64.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 64.557, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 64.766, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 64.956, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 65.039, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 65.039, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 65.039, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 65.039, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 65.039, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 65.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 65.334, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 65.334, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 65.334, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 65.356, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 65.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 65.759, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 65.957, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 66.156, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 66.358, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 66.42, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 66.42, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 66.42, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 66.42, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 66.556, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 66.716, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 66.716, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 66.716, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 66.761, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000, "image": {"color": "blue", "width": 768, "height": 512, "rgb": [20, 88, 233], "size": 3888}}
+{"t": 66.958, "type": "input_audio_buffer.append", "playing": false, "socket": 1, "direction": "send", "samples": 3200, "rms": 0.0, "rate": 16000}
+{"t": 67.034, "type": "input_audio_buffer.processed", "playing": false, "socket": 1, "direction": "recv"}
+{"t": 67.036, "type": "end_requested", "playing": false}
+{"t": 67.048, "type": "session.close", "playing": false, "socket": 1, "direction": "send"}
+{"t": 67.603, "type": "socket_closed", "playing": false, "socket": 1}
+{"t": 70.852, "type": "stop_verified", "playing": false, "media_packets": 0, "display_states": ["ended"]}
